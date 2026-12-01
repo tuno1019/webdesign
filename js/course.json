@@ -44,7 +44,7 @@
 		"csubtitle":"AJAX+json",
         "cref":"download/ex5.pdf",
         "celm":"download/ex5.zip",
-        "csmp":"#",
+        "csmp":"https://ex5lec-a6r9.vercel.app/",
         "cimg":"images/ex5.png"
 	}
 ]

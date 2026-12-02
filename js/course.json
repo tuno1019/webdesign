@@ -46,5 +46,13 @@
         "celm":"download/ex5.zip",
         "csmp":"https://ex5lec-a6r9.vercel.app/",
         "cimg":"images/ex5.png"
+	},
+    {
+		"ctitle":"HW6",
+		"csubtitle":"AJAX+GAS",
+        "cref":"",
+        "celm":"",
+        "csmp":"",
+        "cimg":"images/ex6.png"
 	}
 ]

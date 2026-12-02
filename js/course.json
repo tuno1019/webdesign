@@ -50,9 +50,9 @@
     {
 		"ctitle":"HW6",
 		"csubtitle":"AJAX+GAS",
-        "cref":"",
-        "celm":"",
-        "csmp":"",
+        "cref":"#",
+        "celm":"#",
+        "csmp":"#",
         "cimg":"images/ex6.png"
 	}
 ]

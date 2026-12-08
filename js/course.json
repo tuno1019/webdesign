@@ -52,7 +52,7 @@
 		"csubtitle":"AJAX+GAS",
         "cref":"download/ex6.pdf",
         "celm":"download/ex6.zip",
-        "csmp":"#",
+        "csmp":"https://ex6-rho.vercel.app/",
         "cimg":"images/ex6.png"
 	}
 ]

@@ -1,5 +1,15 @@
 [
 	{
+		"ntitle":"期末12/10更新版",
+		"nsubtitle":"Final",
+        "nref":"download/final.pdf"
+	},
+	{
+		"ntitle":"期末QA參考",
+		"nsubtitle":"QA",
+        "nref":"download/qa.pdf"
+	},
+	{
 		"ntitle":"期中10/28更新版",
 		"nsubtitle":"Midterm",
         "nref":"download/web_mid.pdf"

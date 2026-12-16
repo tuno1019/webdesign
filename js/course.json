@@ -54,5 +54,13 @@
         "celm":"download/ex6.zip",
         "csmp":"https://ex6-rho.vercel.app/",
         "cimg":"images/ex6.png"
+	},
+    {
+		"ctitle":"Demo",
+		"csubtitle":"GAS+Fancybox+AOS",
+        "cref":"download/demo.pdf",
+        "celm":"download/ex_de.zip",
+        "csmp":"#",
+        "cimg":"images/ex_demo.png"
 	}
 ]

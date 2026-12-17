@@ -60,7 +60,7 @@
 		"csubtitle":"GAS+Fancybox+AOS",
         "cref":"download/demo.pdf",
         "celm":"download/ex_de.zip",
-        "csmp":"#",
+        "csmp":"https://exdemo.vercel.app/",
         "cimg":"images/ex_demo.png"
 	}
 ]
